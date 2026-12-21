@@ -1,4 +1,4 @@
-﻿const GEMINI_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models/';
+const GEMINI_ENDPOINT = 'https://generativelanguage.googleapis.com/v1beta/models/';
 const ALLOWED_MODELS = new Set(['gemini-3.5-flash-lite']);
 
 export default async (request) => {
